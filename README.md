@@ -106,9 +106,9 @@ open_to:
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "Talk is cheap. Show me the code."
+> "It is really hard to overstate how big a deal AI is going to be."
 >
-> - **Linus Torvalds** | November 29, 2026
+> - **Sam Altman** | November 30, 2026
 
 <!-- QUOTE:END -->
 
