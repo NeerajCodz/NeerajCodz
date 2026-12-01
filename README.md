@@ -106,9 +106,9 @@ open_to:
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "It is really hard to overstate how big a deal AI is going to be."
+> "AI is one of the most profound things we're working on as humanity."
 >
-> - **Sam Altman** | November 30, 2026
+> - **Sundar Pichai** | December 01, 2026
 
 <!-- QUOTE:END -->
 
