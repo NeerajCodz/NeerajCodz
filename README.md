@@ -106,9 +106,9 @@ open_to:
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "AI is one of the most profound things we're working on as humanity."
+> "Focus is a matter of deciding what things you're not going to do."
 >
-> - **Sundar Pichai** | December 01, 2026
+> - **John Carmack** | December 02, 2026
 
 <!-- QUOTE:END -->
 
