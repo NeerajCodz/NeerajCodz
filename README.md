@@ -106,9 +106,9 @@ open_to:
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "Code is read much more often than it is written."
+> "Design is not just what it looks like and feels like. Design is how it works."
 >
-> - **Guido van Rossum** | December 04, 2026
+> - **Steve Jobs** | December 05, 2026
 
 <!-- QUOTE:END -->
 
