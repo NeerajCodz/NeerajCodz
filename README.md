@@ -106,9 +106,9 @@ open_to:
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "There was no choice but to be pioneers."
+> "UNIX is basically a simple operating system, but you have to be a genius to understand the simplicity."
 >
-> - **Margaret Hamilton** | December 06, 2026
+> - **Dennis Ritchie** | December 07, 2026
 
 <!-- QUOTE:END -->
 
