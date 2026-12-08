@@ -106,9 +106,9 @@ open_to:
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "UNIX is basically a simple operating system, but you have to be a genius to understand the simplicity."
+> "AI is one of the most profound things we're working on as humanity."
 >
-> - **Dennis Ritchie** | December 07, 2026
+> - **Sundar Pichai** | December 08, 2026
 
 <!-- QUOTE:END -->
 
