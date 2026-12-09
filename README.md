@@ -106,9 +106,9 @@ open_to:
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "AI is one of the most profound things we're working on as humanity."
+> "Simplicity is prerequisite for reliability."
 >
-> - **Sundar Pichai** | December 08, 2026
+> - **Edsger W. Dijkstra** | December 09, 2026
 
 <!-- QUOTE:END -->
 
