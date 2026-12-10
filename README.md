@@ -106,9 +106,9 @@ open_to:
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "Simplicity is prerequisite for reliability."
+> "There are only two kinds of languages: the ones people complain about and the ones nobody uses."
 >
-> - **Edsger W. Dijkstra** | December 09, 2026
+> - **Bjarne Stroustrup** | December 10, 2026
 
 <!-- QUOTE:END -->
 
