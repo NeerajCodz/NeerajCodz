@@ -106,9 +106,9 @@ open_to:
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "There are only two kinds of languages: the ones people complain about and the ones nobody uses."
+> "It is really hard to overstate how big a deal AI is going to be."
 >
-> - **Bjarne Stroustrup** | December 10, 2026
+> - **Sam Altman** | December 11, 2026
 
 <!-- QUOTE:END -->
 
