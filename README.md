@@ -106,9 +106,9 @@ open_to:
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "The best way to predict the future is to invent it."
+> "UNIX is basically a simple operating system, but you have to be a genius to understand the simplicity."
 >
-> - **Alan Kay** | December 12, 2026
+> - **Dennis Ritchie** | December 13, 2026
 
 <!-- QUOTE:END -->
 
