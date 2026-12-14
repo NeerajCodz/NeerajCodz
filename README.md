@@ -106,9 +106,9 @@ open_to:
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "UNIX is basically a simple operating system, but you have to be a genius to understand the simplicity."
+> "Premature optimization is the root of all evil."
 >
-> - **Dennis Ritchie** | December 13, 2026
+> - **Donald Knuth** | December 14, 2026
 
 <!-- QUOTE:END -->
 
