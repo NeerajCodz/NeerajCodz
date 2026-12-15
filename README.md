@@ -106,9 +106,9 @@ open_to:
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "Premature optimization is the root of all evil."
+> "There was no choice but to be pioneers."
 >
-> - **Donald Knuth** | December 14, 2026
+> - **Margaret Hamilton** | December 15, 2026
 
 <!-- QUOTE:END -->
 
