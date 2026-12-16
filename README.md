@@ -108,7 +108,7 @@ open_to:
 <!-- QUOTE:START -->
 > "There was no choice but to be pioneers."
 >
-> - **Margaret Hamilton** | December 15, 2026
+> - **Margaret Hamilton** | December 16, 2026
 
 <!-- QUOTE:END -->
 
