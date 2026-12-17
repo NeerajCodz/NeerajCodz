@@ -106,9 +106,9 @@ open_to:
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "There was no choice but to be pioneers."
+> "Design is not just what it looks like and feels like. Design is how it works."
 >
-> - **Margaret Hamilton** | December 16, 2026
+> - **Steve Jobs** | December 17, 2026
 
 <!-- QUOTE:END -->
 
