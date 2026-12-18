@@ -106,9 +106,9 @@ open_to:
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "AI is one of the most profound things we're working on as humanity."
+> "Some people, when confronted with a problem, think 'I know, I'll use regular expressions.' Now they have two problems."
 >
-> - **Sundar Pichai** | December 18, 2026
+> - **Jamie Zawinski** | December 19, 2026
 
 <!-- QUOTE:END -->
 
