@@ -108,7 +108,7 @@ open_to:
 <!-- QUOTE:START -->
 > "Some people, when confronted with a problem, think 'I know, I'll use regular expressions.' Now they have two problems."
 >
-> - **Jamie Zawinski** | December 19, 2026
+> - **Jamie Zawinski** | December 20, 2026
 
 <!-- QUOTE:END -->
 
