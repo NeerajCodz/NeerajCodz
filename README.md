@@ -106,9 +106,9 @@ open_to:
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "Some people, when confronted with a problem, think 'I know, I'll use regular expressions.' Now they have two problems."
+> "It is really hard to overstate how big a deal AI is going to be."
 >
-> - **Jamie Zawinski** | December 20, 2026
+> - **Sam Altman** | December 21, 2026
 
 <!-- QUOTE:END -->
 
