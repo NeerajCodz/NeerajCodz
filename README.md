@@ -106,9 +106,9 @@ open_to:
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "There are only two kinds of languages: the ones people complain about and the ones nobody uses."
+> "Design is not just what it looks like and feels like. Design is how it works."
 >
-> - **Bjarne Stroustrup** | December 22, 2026
+> - **Steve Jobs** | December 23, 2026
 
 <!-- QUOTE:END -->
 
