@@ -106,9 +106,9 @@ open_to:
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "Design is not just what it looks like and feels like. Design is how it works."
+> "The best way to predict the future is to invent it."
 >
-> - **Steve Jobs** | December 23, 2026
+> - **Alan Kay** | December 24, 2026
 
 <!-- QUOTE:END -->
 
