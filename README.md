@@ -106,9 +106,9 @@ open_to:
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "UNIX is basically a simple operating system, but you have to be a genius to understand the simplicity."
+> "Talk is cheap. Show me the code."
 >
-> - **Dennis Ritchie** | December 25, 2026
+> - **Linus Torvalds** | December 26, 2026
 
 <!-- QUOTE:END -->
 
