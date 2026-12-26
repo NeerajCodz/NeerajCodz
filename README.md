@@ -106,9 +106,9 @@ open_to:
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "Talk is cheap. Show me the code."
+> "Measuring programming progress by lines of code is like measuring aircraft building progress by weight."
 >
-> - **Linus Torvalds** | December 26, 2026
+> - **Bill Gates** | December 27, 2026
 
 <!-- QUOTE:END -->
 
