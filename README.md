@@ -106,9 +106,9 @@ open_to:
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "Measuring programming progress by lines of code is like measuring aircraft building progress by weight."
+> "Premature optimization is the root of all evil."
 >
-> - **Bill Gates** | December 27, 2026
+> - **Donald Knuth** | December 28, 2026
 
 <!-- QUOTE:END -->
 
