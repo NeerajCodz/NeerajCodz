@@ -106,9 +106,9 @@ open_to:
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "AI is one of the most profound things we're working on as humanity."
+> "There are only two kinds of languages: the ones people complain about and the ones nobody uses."
 >
-> - **Sundar Pichai** | December 31, 2026
+> - **Bjarne Stroustrup** | January 01, 2027
 
 <!-- QUOTE:END -->
 
