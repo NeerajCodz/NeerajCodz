@@ -106,9 +106,9 @@ open_to:
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "There are only two kinds of languages: the ones people complain about and the ones nobody uses."
+> "UNIX is basically a simple operating system, but you have to be a genius to understand the simplicity."
 >
-> - **Bjarne Stroustrup** | January 01, 2027
+> - **Dennis Ritchie** | January 02, 2027
 
 <!-- QUOTE:END -->
 
